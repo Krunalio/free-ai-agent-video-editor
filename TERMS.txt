@@ -1,0 +1,8 @@
+STORY STUDIO FREE: TERMS OF USE
+Copyright (c) 2026 Krunal. All rights reserved.
+
+1. You may install and use this app for free, for personal and commercial work.
+2. The videos you make are yours. You are responsible for having the rights to the scripts, voices, music and pictures you use.
+3. You may share the link to the official download page. You may not sell the app, publish changed copies of it, or present it as your own.
+4. The app comes as it is, without any warranty. As far as the law allows, the maker is not responsible for loss or damage from using it.
+5. Parts made by others, such as FFmpeg, Python and the fonts, keep their own licences. These terms do not limit any right those licences give you. See THIRD-PARTY-NOTICES.txt.

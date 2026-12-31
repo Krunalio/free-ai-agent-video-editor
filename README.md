@@ -4,12 +4,13 @@
 
 A free video editor for story reels that AI agents can edit with you, through Claude. Paste a script, add your voice, get a finished video. Works in Hindi, English and Hinglish, on your own Windows computer.
 
-![The home page](docs/1-home.jpg)
+![Claude directing the crew](docs/7-crew-claude.jpg)
 
 - Edit and Crew views, 3 templates, export for Reels, Shorts and YouTube
 - No time limit, no watermark, no account
 - **AI agent editing:** connect Claude, then build and edit a story by chatting. This needs the Claude desktop app and your own Claude account
-- **Crew:** 12 built-in helpers add colours, camera moves, effects and sounds. No AI account needed
+- **12-helper crew, directed by Claude:** say "run the crew on my story". Claude reads the story and decides which helpers to use, what each one does in each scene, and why. You watch them work on screen
+- **Quick crew without Claude:** press Start crew and the same helpers follow built-in rules. No AI account needed
 - New versions download by themselves
 
 ## Download

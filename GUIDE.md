@@ -58,7 +58,12 @@ Then type, for example:
 - "Make a story video about a small tea shop owner. Show me the script first."
 - "My voice MP3 and pictures are in Downloads. Build the video."
 - "Show me all scenes and fix anything that looks wrong."
+- "Run the crew on this story and make it more emotional."
 - "Export it for Reels."
+
+![Claude directing the crew](docs/7-crew-claude.jpg)
+
+When you ask for the crew, Claude is the director. It decides which of the 12 helpers to use, what each does in each scene, and why. The app opens the crew view so you can watch. Press **Pause Claude** to stop, or say "undo the crew" to take it all back.
 
 Turn on **Live view** in the app to watch Claude work, scene by scene.
 
